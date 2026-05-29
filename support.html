@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>研芽岛 · 支持与帮助</title>
+<style>
+  :root { --primary:#40A666; --primary-dark:#2E8F52; --primary-light:#D4EFDD;
+    --bg:#FAFCFA; --text:#1A1F1A; --text-secondary:rgba(26,31,26,0.7);
+    --text-tertiary:rgba(26,31,26,0.5); }
+  *{box-sizing:border-box;}
+  body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;
+    background:linear-gradient(180deg, #EBF7EF 0%, #FAFCFA 280px);color:var(--text);line-height:1.7;}
+  .container{max-width:720px;margin:0 auto;padding:24px 20px 60px;}
+  header{text-align:center;padding:20px 0 30px;}
+  header .emoji{font-size:64px;display:block;margin-bottom:12px;}
+  header h1{margin:0 0 4px;font-size:26px;color:var(--primary-dark);}
+  header .sub{font-size:14px;color:var(--text-secondary);}
+  .card{background:white;border-radius:14px;padding:20px;margin-bottom:14px;
+    box-shadow:0 1px 3px rgba(0,0,0,0.06);}
+  .card h2{margin:0 0 12px;font-size:16px;display:flex;align-items:center;gap:8px;}
+  .card p,.card li{font-size:14px;color:var(--text-secondary);margin:6px 0;}
+  .card ul{padding-left:20px;}
+  .contact{display:flex;align-items:center;gap:12px;padding:14px;
+    background:var(--primary-light);border-radius:12px;margin-top:12px;}
+  .contact .label{flex:1;font-weight:500;}
+  .contact a{color:var(--primary-dark);text-decoration:none;font-weight:600;}
+  .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;}
+  .links a{padding:6px 14px;background:var(--primary-light);border-radius:20px;
+    color:var(--primary-dark);text-decoration:none;font-size:13px;font-weight:500;}
+  .footer{margin-top:40px;padding-top:16px;border-top:1px solid rgba(0,0,0,0.08);
+    font-size:12px;color:var(--text-tertiary);text-align:center;}
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#121512;--text:#E8EBE8;
+      --text-secondary:rgba(232,235,232,0.7);--text-tertiary:rgba(232,235,232,0.5);}
+    body{background:linear-gradient(180deg, #1A2B1F 0%, #121512 280px);}
+    .card{background:#1F231F;}
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <span class="emoji">🏝️</span>
+    <h1>研芽岛</h1>
+    <div class="sub">你的考研陪跑小岛 · 帮助与支持</div>
+  </header>
+
+  <div class="card">
+    <h2>📮 联系我们</h2>
+    <p>无论是功能建议、问题反馈，还是仅仅说声你好——我们都会认真阅读每一条消息。</p>
+    <div class="contact">
+      <span class="label">📧 邮箱</span>
+      <a href="mailto:support@yanyaisland.app">support@yanyaisland.app</a>
+    </div>
+    <p style="font-size:12px;color:var(--text-tertiary);margin-top:14px;">
+      工作时间一般 7 个工作日内回复。请在邮件中说明：设备型号、iOS/Android 版本、App 版本（设置 → 关于）、问题描述与复现步骤。
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>❓ 常见问题</h2>
+    <p><strong>Q：我的数据存在哪里？</strong></p>
+    <p>所有数据仅保存在你的设备本地，不会上传任何服务器。卸载应用 = 永久清除。</p>
+    <p><strong>Q：换手机怎么迁移数据？</strong></p>
+    <p>iOS：开启 iCloud 同步即可（系统自带 SwiftData 同步，无需额外操作）。Android：开启系统备份后通过 Google 账号/厂商云迁移。</p>
+    <p><strong>Q：所有功能都是免费的吗？</strong></p>
+    <p>是的，本应用<strong>全部功能完全免费</strong>——题库、知识文章、答疑 FAQ、AI 对话、岛屿养成、专注计时等所有模块均开放使用，无任何内购、订阅或会员收费。</p>
+    <p><strong>Q：未来会收费吗？</strong></p>
+    <p>暂无计划。若未来真的需要引入新增收费模块，我们会通过应用内通知和更新日志提前告知，且不会影响你当前已有功能的免费使用。</p>
+    <p><strong>Q：题库会持续更新吗？</strong></p>
+    <p>会。我们会基于用户反馈和考研动态，定期通过 App 更新追加新题型与解析，全部免费。</p>
+  </div>
+
+  <div class="card">
+    <h2>📜 法律声明</h2>
+    <div class="links">
+      <a href="privacy.html">隐私政策</a>
+      <a href="privacy_en.html">Privacy (EN)</a>
+      <a href="terms.html">用户协议</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    © 研芽岛 · YanYa Island Team · v1.0.0 · 本页面无 Cookie、无追踪脚本
+  </div>
+</div>
+</body>
+</html>
